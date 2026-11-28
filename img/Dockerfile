@@ -1,4 +1,4 @@
-FROM alpine:3.18.3
+FROM alpine:3.24.4
 LABEL maintainer="Steven R. Loomis <srl295@gmail.com>" org.opencontainers.image.source="https://github.com/codehivetx/halos"
 VOLUME /data
 # EXTRA: for admin
